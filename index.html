@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaMine — One File Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="noise"></div><div class="grid-bg"></div>
+  <div class="orb one"></div><div class="orb two"></div><div class="orb three"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="navbar">
+        <div class="brand" onclick="showView('home')">
+          <div class="logo"></div>
+          <div><h1>NovaMine</h1><p>One File Prototype</p></div>
+        </div>
+        <div class="nav-links">
+          <button data-nav="home" class="active" onclick="showView('home')">الرئيسية</button>
+          <button data-nav="auth" onclick="showView('auth')">الدخول</button>
+          <button data-nav="dashboard" onclick="showView('dashboard')">لوحة المستخدم</button>
+          <button data-nav="system" onclick="showView('system')">لوحة النظام</button>
+        </div>
+      </nav>
+
+      <!-- HOME -->
+      <section id="home" class="view active">
+        <div class="hero">
+          <div>
+            <div class="badge">⚡ نسخة ملف واحد — التنقل يعمل داخل نفس الصفحة</div>
+            <h2 class="big">شغّل جهازك الافتراضي داخل عالم <span class="gradient-text">مضيء ومتحرك</span></h2>
+            <p class="lead">هذه نسخة موحدة من الواجهة: الرئيسية، الدخول، لوحة المستخدم، ولوحة النظام — كلها داخل ملف واحد، بدون مشاكل روابط أو تنقل.</p>
+            <div class="actions">
+              <button class="btn primary" onclick="showView('auth')">ابدأ التجربة ←</button>
+              <button class="btn ghost" onclick="showView('dashboard')">شاهد لوحة المستخدم ←</button>
+              <button class="btn ghost" onclick="showView('system')">لوحة النظام ←</button>
+            </div>
+            <div class="stats">
+              <div class="stat-card"><strong>+12K</strong><span>مستخدم</span></div>
+              <div class="stat-card"><strong>342</strong><span>طلب مراجعة</span></div>
+              <div class="stat-card"><strong>+8.7K</strong><span>إحالة</span></div>
+            </div>
+          </div>
+          <div class="miner-wrap">
+            <div class="miner-glow"></div>
+            <div class="miner-card">
+              <div class="scan-line"></div>
+              <div class="miner-head"><div><p>Virtual Miner</p><h3>Nova Core V2</h3></div><div class="chip">⚙️</div></div>
+              <div class="core-area"><div class="ring three"><div class="orbit-dot"></div></div><div class="ring one"></div><div class="ring two"></div><div class="core"><div class="core-inner">✦</div></div></div>
+              <div class="mini-stats"><div class="mini"><small>النشاط</small><b>99%</b></div><div class="mini"><small>النقاط</small><b>1.486</b></div><div class="mini"><small>الحالة</small><b>نشط</b></div></div>
+              <div class="progress-box"><div class="progress-title"><span>تقدم المحاكاة اليومي</span><span>82%</span></div><div class="progress"><span style="--value:82%"></span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="section">
+          <div class="section-head"><div><div class="eyebrow">مميزات أساسية</div><h2>واجهة أمتع وأكثر حياة</h2></div><p>خلفية نجوم، ضوء تفاعلي، كروت زجاجية، وتنقل داخلي بدون مغادرة الملف.</p></div>
+          <div class="features">
+            <div class="feature"><div class="feature-icon">✨</div><h3>حركة دخول</h3><p>العناصر تظهر بنعومة وبتصميم فخم.</p></div>
+            <div class="feature"><div class="feature-icon">🌌</div><h3>خلفية نجوم</h3><p>جزيئات خفيفة تعطي إحساس Cyber.</p></div>
+            <div class="feature"><div class="feature-icon">💠</div><h3>تصميم زجاجي</h3><p>كروت شفافة وحدود مضيئة.</p></div>
+            <div class="feature"><div class="feature-icon">🛰️</div><h3>لوحة النظام</h3><p>متابعة الطلبات والمستخدمين.</p></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head"><div><div class="eyebrow">الباقات</div><h2>بطاقات أنيقة</h2></div><p>هذه واجهة تجريبية فقط، لا توجد عمليات دفع حقيقية.</p></div>
+          <div class="plans">
+            <div class="plan"><small>بداية خفيفة</small><h3>Level 1</h3><div class="price">10 USDT</div><div class="divider"></div><ul><li>Virtual Miner V1</li><li>نقاط محاكاة يومية</li><li>مراجعة من النظام</li></ul></div>
+            <div class="plan"><small>الأكثر توازنًا</small><h3>Level 2</h3><div class="price">25 USDT</div><div class="divider"></div><ul><li>Virtual Miner V2</li><li>معدل نقاط أعلى</li><li>مميزات إضافية</li></ul></div>
+            <div class="plan"><small>تجربة متقدمة</small><h3>Level 3</h3><div class="price">50 USDT</div><div class="divider"></div><ul><li>Virtual Miner V3</li><li>مراقبة نشاط محسنة</li><li>مميزات متقدمة</li></ul></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- AUTH -->
+      <section id="auth" class="view">
+        <div class="auth-layout">
+          <div>
+            <div class="badge">🔐 دخول آمن بتصميم NovaMine V2</div>
+            <h2 class="big">بوابة المستخدم <span class="gradient-text">بشكل فخم وسهل</span></h2>
+            <p class="lead">ادخل لحسابك أو أنشئ حساب جديد مع رمز دعوة اختياري. عند الضغط سيأخذك للوحة المستخدم داخل نفس الملف.</p>
+            <div class="note">هذه صفحة تصميم فقط، لا تحفظ بيانات حقيقية الآن.</div>
+          </div>
+          <div class="miner-wrap">
+            <div class="miner-glow"></div>
+            <div class="auth-card">
+              <div class="scan-line"></div>
+              <div class="miner-head"><div><p id="authDesc">ادخل بياناتك للانتقال إلى لوحة المستخدم.</p><h3 id="authTitle">تسجيل الدخول</h3></div><div class="chip">🔐</div></div>
+              <div class="tabs"><button class="tab active" data-tab="login" onclick="setAuthTab('login')">دخول</button><button class="tab" data-tab="register" onclick="setAuthTab('register')">حساب جديد</button></div>
+              <form id="loginForm" class="form active" onsubmit="fakeLogin(event)">
+                <div class="field"><label>البريد الإلكتروني</label><input type="email" placeholder="example@email.com" required></div>
+                <div class="field"><label>كلمة المرور</label><input type="password" placeholder="••••••••" required></div>
+                <button class="btn primary" style="width:100%" type="submit">دخول إلى الحساب ←</button>
+                <div class="message" id="loginMsg">✅ تم تسجيل الدخول كتجربة. سيتم نقلك الآن.</div>
+              </form>
+              <form id="registerForm" class="form" onsubmit="fakeLogin(event)">
+                <div class="field"><label>اسم المستخدم</label><input type="text" placeholder="مثال: Akira" required></div>
+                <div class="field"><label>البريد الإلكتروني</label><input type="email" placeholder="example@email.com" required></div>
+                <div class="field"><label>كلمة المرور</label><input type="password" placeholder="••••••••" required></div>
+                <div class="field"><label>رمز الدعوة</label><input type="text" placeholder="اختياري: REF-AKIRA"></div>
+                <button class="btn primary" style="width:100%" type="submit">إنشاء الحساب ←</button>
+                <div class="message" id="registerMsg">✅ تم إنشاء الحساب كتجربة. سيتم نقلك الآن.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- USER DASHBOARD -->
+      <section id="dashboard" class="view">
+        <div class="dash-layout">
+          <aside class="side">
+            <div class="side-card"><h3>🌙 Akira</h3><p>ID: NM-2048 • Level 1</p></div>
+            <div class="side-nav">
+              <button onclick="showView('home')">🏠 الرئيسية</button>
+              <button onclick="document.getElementById('userMiner').scrollIntoView({behavior:'smooth'})">⚙️ الجهاز</button>
+              <button onclick="document.getElementById('userTx').scrollIntoView({behavior:'smooth'})">📜 السجل</button>
+              <button onclick="showView('system')">🛰️ لوحة النظام</button>
+            </div>
+            <div class="note">كل الأرقام هنا للمعاينة فقط.</div>
+          </aside>
+          <main>
+            <div class="topbar">
+              <div><h2>مرحبًا، Akira ✨</h2><p>تابع جهازك الافتراضي، طلباتك، الإحالات، وسجل النشاط من مكان واحد.</p></div>
+              <div class="actions"><button class="btn primary" onclick="openModal('withdrawModal')">طلب سحب</button><button class="btn ghost" onclick="openModal('depositModal')">شراء / تفعيل باقة</button></div>
+            </div>
+            <div class="overview">
+              <div class="stat"><small>الرصيد الحالي</small><strong>4.82 USDT</strong><span>قابل للمراجعة</span></div>
+              <div class="stat"><small>نقاط اليوم</small><strong>0.86</strong><span>محاكاة يومية</span></div>
+              <div class="stat"><small>إجمالي السحب</small><strong>12.40 USDT</strong><span>3 عمليات</span></div>
+              <div class="stat"><small>إحالات نشطة</small><strong>5</strong><span>REF-AKIRA</span></div>
+            </div>
+            <div class="content-grid">
+              <div class="card" id="userMiner"><div class="scan-line"></div><div class="card-inner">
+                <div class="card-head"><div><h3>Nova Core V2</h3><p>جهاز محاكاة نشط — Level 1</p></div><span class="pill">نشط الآن</span></div>
+                <div class="core-area"><div class="ring three"><div class="orbit-dot"></div></div><div class="ring one"></div><div class="ring two"></div><div class="core"><div class="core-inner">✦</div></div></div>
+                <div class="mini-stats"><div class="mini"><small>الطاقة</small><b>98%</b></div><div class="mini"><small>النشاط</small><b>24h</b></div><div class="mini"><small>الحالة</small><b>مستقر</b></div></div>
+                <div class="progress-box"><div class="progress-title"><span>تقدم المحاكاة اليومي</span><span>82%</span></div><div class="progress"><span style="--value:82%"></span></div></div>
+              </div></div>
+              <div class="stack">
+                <div class="card"><div class="card-inner"><div class="card-head"><div><h3>رابط الدعوة</h3><p>شارك الرابط التجريبي.</p></div><span class="pill">5 مستخدمين</span></div><div class="ref-link"><input id="refInput" value="https://novamine.example/register?ref=REF-AKIRA" readonly><button class="copy-btn" onclick="copyRef()">نسخ</button></div></div></div>
+                <div class="card"><div class="card-inner"><div class="card-head"><div><h3>الباقات</h3><p>اختر باقة للتفعيل من النظام لاحقًا.</p></div></div><div class="rows"><div class="row"><strong>Level 1 — 10 USDT</strong><small>Virtual Miner V1</small></div><div class="row"><strong>Level 2 — 25 USDT</strong><small>Virtual Miner V2</small></div><div class="row"><strong>Level 3 — 50 USDT</strong><small>Virtual Miner V3</small></div></div></div></div>
+              </div>
+            </div>
+            <div class="card" id="userTx" style="margin-top:18px"><div class="card-inner"><div class="card-head"><div><h3>سجل العمليات</h3><p>معاينة لشكل الطلبات.</p></div><span class="pill">آخر النشاط</span></div><div class="rows" id="txList">
+              <div class="request-row"><div class="row-main"><strong>طلب سحب</strong><small>TRC20 • Wallet ending 8FA</small></div><div class="row-meta"><span class="tag">3.00 USDT</span><span class="status pending">قيد المراجعة</span></div></div>
+              <div class="request-row"><div class="row-main"><strong>تفعيل باقة</strong><small>Level 1 • TX Hash مرفق</small></div><div class="row-meta"><span class="tag">10.00 USDT</span><span class="status done">مقبول</span></div></div>
+            </div></div></div>
+          </main>
+        </div>
+      </section>
+
+      <!-- SYSTEM -->
+      <section id="system" class="view">
+        <div class="dash-layout">
+          <aside class="side">
+            <div class="side-card"><h3>🛰️ لوحة النظام</h3><p>مراقبة الطلبات، المستخدمين، الإحالات، والإشعارات.</p></div>
+            <div class="side-nav">
+              <button onclick="showView('home')">🏠 الرئيسية</button>
+              <button onclick="showView('dashboard')">👤 لوحة المستخدم</button>
+              <button onclick="document.getElementById('sysRequests').scrollIntoView({behavior:'smooth'})">💸 الطلبات</button>
+              <button onclick="document.getElementById('sysUsers').scrollIntoView({behavior:'smooth'})">👥 المستخدمون</button>
+            </div>
+            <div class="note">القبول والرفض والحذف تجريبي بصري فقط.</div>
+          </aside>
+          <main>
+            <div class="topbar"><div><h2>لوحة النظام ✨</h2><p>مركز متابعة الطلبات والمستخدمين والإشعارات.</p></div><div class="actions"><button class="btn primary" onclick="document.getElementById('sysRequests').scrollIntoView({behavior:'smooth'})">مراجعة الطلبات</button><button class="btn ghost" onclick="document.getElementById('sysUsers').scrollIntoView({behavior:'smooth'})">إدارة المستخدمين</button></div></div>
+            <div class="overview">
+              <div class="stat"><small>إجمالي المستخدمين</small><strong>186</strong><span>+12 اليوم</span></div>
+              <div class="stat"><small>طلبات قيد المراجعة</small><strong>24</strong><span>سحب وتفعيل</span></div>
+              <div class="stat"><small>سحوبات اليوم</small><strong>42.50 USDT</strong><span>معاينة فقط</span></div>
+              <div class="stat"><small>إحالات مكتملة</small><strong>87</strong><span>نشاط جيد</span></div>
+            </div>
+            <div class="content-grid">
+              <div class="card" id="sysRequests"><div class="scan-line"></div><div class="card-inner">
+                <div class="card-head"><div><h3>طلبات المراجعة</h3><p>مراجعة الشبكة، العنوان، المبلغ، وحالة الطلب.</p></div><span class="pill">Live</span></div>
+                <div class="filters"><button class="filter active" onclick="filterRequests('all',this)">الكل</button><button class="filter" onclick="filterRequests('withdraw',this)">سحب</button><button class="filter" onclick="filterRequests('activation',this)">تفعيل</button><button class="filter" onclick="filterRequests('pending',this)">قيد المراجعة</button></div>
+                <div class="rows">
+                  <div class="request-row sys-request" data-type="withdraw" data-state="pending"><div class="row-main"><strong>Akira — طلب سحب</strong><small>TRC20 • wallet: TQ9...8FA • قبل 4 دقائق</small><div class="row-meta"><span class="tag">3.00 USDT</span><span class="status pending">قيد المراجعة</span></div></div><div class="row-actions"><button class="btn ok" onclick="markRequest(this,'done')">قبول</button><button class="btn bad" onclick="markRequest(this,'reject')">رفض</button><button class="btn ghost" onclick="openModal('detailsModal')">تفاصيل</button></div></div>
+                  <div class="request-row sys-request" data-type="withdraw" data-state="pending"><div class="row-main"><strong>Luna — طلب سحب</strong><small>BEP20 • wallet: 0x71...2BC • قبل 16 دقيقة</small><div class="row-meta"><span class="tag">7.40 USDT</span><span class="status pending">قيد المراجعة</span></div></div><div class="row-actions"><button class="btn ok" onclick="markRequest(this,'done')">قبول</button><button class="btn bad" onclick="markRequest(this,'reject')">رفض</button><button class="btn ghost" onclick="openModal('detailsModal')">تفاصيل</button></div></div>
+                  <div class="request-row sys-request" data-type="activation" data-state="pending"><div class="row-main"><strong>Ray — طلب تفعيل باقة</strong><small>Level 2 • TRC20 • TX Hash مرفق</small><div class="row-meta"><span class="tag">25.00 USDT</span><span class="status pending">قيد المراجعة</span></div></div><div class="row-actions"><button class="btn ok" onclick="markRequest(this,'done')">قبول</button><button class="btn bad" onclick="markRequest(this,'reject')">رفض</button><button class="btn ghost" onclick="openModal('detailsModal')">تفاصيل</button></div></div>
+                </div>
+              </div></div>
+              <div class="stack">
+                <div class="card"><div class="card-inner"><div class="card-head"><div><h3>إشعارات النظام</h3><p>آخر التنبيهات المهمة.</p></div><span class="pill">4 جديدة</span></div><div class="rows">
+                  <div class="notification"><div class="notification-icon">💸</div><div><strong>طلب سحب جديد</strong><small>Akira أرسل طلب سحب بقيمة 3.00 USDT.</small></div></div>
+                  <div class="notification"><div class="notification-icon">💠</div><div><strong>طلب تفعيل باقة</strong><small>Ray اختار Level 2 وأرسل بيانات الشبكة.</small></div></div>
+                  <div class="notification"><div class="notification-icon">👥</div><div><strong>إحالة مكتملة</strong><small>REF-AKIRA استخدمه مستخدم جديد.</small></div></div>
+                </div></div></div>
+              </div>
+            </div>
+            <div class="card" id="sysUsers" style="margin-top:18px"><div class="card-inner">
+              <div class="card-head"><div><h3>المستخدمون</h3><p>متابعة الرصيد والسحب والإحالات وحالة الحساب.</p></div><span class="pill">186 مستخدم</span></div>
+              <input class="search-input" id="userSearch" type="search" placeholder="ابحث باسم المستخدم أو رمز الدعوة..." oninput="searchUsers()">
+              <div class="users-table" id="usersTable" style="margin-top:14px">
+                <div class="user-row" data-user="akira ref-akira"><div class="user-name"><div class="small-avatar">🌙</div><div><strong>Akira</strong><small>REF-AKIRA • Level 1</small></div></div><div class="user-cell"><strong>4.82 USDT</strong><small>الرصيد الحالي</small></div><div class="user-cell"><strong>12.40 USDT</strong><small>إجمالي السحب</small></div><div class="user-cell"><strong>5 إحالات</strong><small>2 نشطة</small></div><div class="row-actions"><button class="btn ghost" onclick="openModal('userModal')">عرض</button><button class="btn warn" onclick="freezeUser(this)">تجميد</button><button class="btn bad" onclick="deleteUser(this)">حذف</button></div></div>
+                <div class="user-row" data-user="luna ref-luna"><div class="user-name"><div class="small-avatar">✨</div><div><strong>Luna</strong><small>REF-LUNA • Level 2</small></div></div><div class="user-cell"><strong>18.20 USDT</strong><small>الرصيد الحالي</small></div><div class="user-cell"><strong>7.00 USDT</strong><small>إجمالي السحب</small></div><div class="user-cell"><strong>9 إحالات</strong><small>6 نشطة</small></div><div class="row-actions"><button class="btn ghost" onclick="openModal('userModal')">عرض</button><button class="btn warn" onclick="freezeUser(this)">تجميد</button><button class="btn bad" onclick="deleteUser(this)">حذف</button></div></div>
+                <div class="user-row" data-user="ray ref-ray"><div class="user-name"><div class="small-avatar">💠</div><div><strong>Ray</strong><small>REF-RAY • Level 2 Pending</small></div></div><div class="user-cell"><strong>2.15 USDT</strong><small>الرصيد الحالي</small></div><div class="user-cell"><strong>1.00 USDT</strong><small>إجمالي السحب</small></div><div class="user-cell"><strong>1 إحالة</strong><small>0 نشطة</small></div><div class="row-actions"><button class="btn ghost" onclick="openModal('userModal')">عرض</button><button class="btn warn" onclick="freezeUser(this)">تجميد</button><button class="btn bad" onclick="deleteUser(this)">حذف</button></div></div>
+              </div>
+            </div></div>
+          </main>
+        </div>
+      </section>
+
+      <footer>NovaMine Rewards Simulation — One File Prototype</footer>
+    </div>
+  </main>
+
+  <!-- MODALS -->
+  <div class="modal-backdrop" id="withdrawModal"><div class="modal"><div class="modal-head"><div><h3>طلب سحب</h3><p>أرسل الطلب للمراجعة من النظام لاحقًا.</p></div><button class="close" onclick="closeModals()">×</button></div><form class="modal-body" onsubmit="submitWithdraw(event)"><div class="field"><label>المبلغ</label><input type="number" min="3" step="0.01" placeholder="3.00" required></div><div class="field"><label>شبكة USDT</label><select required><option value="">اختر الشبكة</option><option>TRC20</option><option>BEP20</option><option>ERC20</option></select></div><div class="field"><label>عنوان المحفظة</label><input type="text" placeholder="ضع عنوان المحفظة هنا" required></div><div class="modal-actions"><button class="btn primary" type="submit">إرسال الطلب</button><button class="btn ghost" type="button" onclick="closeModals()">إلغاء</button></div></form></div></div>
+  <div class="modal-backdrop" id="depositModal"><div class="modal"><div class="modal-head"><div><h3>شراء / تفعيل باقة</h3><p>املأ البيانات ثم يراجع النظام الطلب لاحقًا.</p></div><button class="close" onclick="closeModals()">×</button></div><form class="modal-body" onsubmit="submitDeposit(event)"><div class="field"><label>اختر الباقة</label><select required><option value="">اختر الباقة</option><option>Level 1 — 10 USDT</option><option>Level 2 — 25 USDT</option><option>Level 3 — 50 USDT</option></select></div><div class="field"><label>شبكة USDT</label><select required><option value="">اختر الشبكة</option><option>TRC20</option><option>BEP20</option><option>ERC20</option></select></div><div class="field"><label>TX Hash أو ملاحظة الدفع</label><textarea placeholder="ضع TX Hash أو تفاصيل الإرسال هنا" required></textarea></div><div class="modal-actions"><button class="btn primary" type="submit">إرسال للمراجعة</button><button class="btn ghost" type="button" onclick="closeModals()">إلغاء</button></div></form></div></div>
+  <div class="modal-backdrop" id="detailsModal"><div class="modal"><div class="modal-head"><div><h3>تفاصيل الطلب</h3><p>معاينة معلومات الطلب قبل اتخاذ القرار.</p></div><button class="close" onclick="closeModals()">×</button></div><div class="modal-body"><div class="row"><strong>المستخدم: Akira</strong><small>الشبكة: TRC20 • الحالة: قيد المراجعة</small></div><textarea placeholder="ملاحظة النظام الداخلية..."></textarea><div class="modal-actions"><button class="btn ok" onclick="closeModals();showToast('تم قبول الطلب كتجربة ✅')">قبول كتجربة</button><button class="btn bad" onclick="closeModals();showToast('تم رفض الطلب كتجربة ✅')">رفض كتجربة</button></div></div></div></div>
+  <div class="modal-backdrop" id="userModal"><div class="modal"><div class="modal-head"><div><h3>ملف المستخدم</h3><p>معاينة سريعة لحساب المستخدم ونشاطه.</p></div><button class="close" onclick="closeModals()">×</button></div><div class="modal-body"><div class="row"><strong>Akira — REF-AKIRA</strong><small>الرصيد: 4.82 USDT • إجمالي السحب: 12.40 USDT</small></div><textarea placeholder="ملاحظة على حساب المستخدم..."></textarea><div class="modal-actions"><button class="btn primary" onclick="closeModals();showToast('تم حفظ الملاحظة كتجربة ✅')">حفظ ملاحظة</button><button class="btn ghost" onclick="closeModals()">إغلاق</button></div></div></div></div>
+
+  <div class="toast" id="toast">تم تنفيذ التجربة بنجاح ✅</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
